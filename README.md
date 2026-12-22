@@ -3,7 +3,7 @@
 UI library for Roblox scripts that looks like an old hi-fi receiver.
 
 It's one file. Textures and click sounds are generated the first time you run it, so there are no asset ids.
-
+![preview](preview.gif)
 ## Getting started
 
 ```lua
